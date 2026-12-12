@@ -53,7 +53,7 @@ while time.time() < deadline:
 gens = [o for o in obs if o["type"] == "GENERATION"]
 tools = [o for o in obs if o.get("name") in ("search_listings", "estimate_rent")]
 print(f"{len(obs)} observations: {sorted({(o['type'], o.get('name')) for o in obs})}")
-assert len(gens) == 3, f"expected 3 model calls, got {len(gens)}"
+assert len(gens) == 3, f"expected one generation per model call (3), got {len(gens)}: {[g.get('name') for g in gens]}"
 assert all((g.get("usageDetails") or {}).get("input") == 900 for g in gens), [g.get("usageDetails") for g in gens]
 assert {t["name"] for t in tools} == {"search_listings", "estimate_rent"}
 assert len({o["traceId"] for o in obs}) == 1, "one trace for the whole turn"

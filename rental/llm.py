@@ -36,6 +36,13 @@ def chat_model() -> BaseChatModel | None:
             max_output_tokens=4096,
         )
     from langchain_anthropic import ChatAnthropic
+
+    from rental import tracing
+    if tracing.enabled():
+        # The Anthropic SDK emits its own OpenTelemetry span per request, and Langfuse picks up
+        # every span; together with the LangChain callback each model call would be recorded
+        # twice and its tokens counted twice. Keep the callback: it also has the agent and tools.
+        os.environ.setdefault("ANTHROPIC_OPEN_TELEMETRY", "false")
     return ChatAnthropic(
         model=os.environ.get("LLM_MODEL", "claude-opus-5-5"),
         max_tokens=16000,
