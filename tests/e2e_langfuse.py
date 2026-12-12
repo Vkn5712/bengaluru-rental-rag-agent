@@ -11,6 +11,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(__file__))
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # repo root, for `rental`
 from mock_anthropic import MockAnthropic, text, tool_use  # noqa: E402
 
 mock = MockAnthropic([
