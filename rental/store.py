@@ -100,6 +100,8 @@ def dsn() -> str:
 
 def connect(url: str | None = None) -> psycopg.Connection:
     conn = psycopg.connect(url or dsn(), row_factory=dict_row, autocommit=True)
+    # On a fresh database the extension does not exist yet, and register_vector needs its type.
+    conn.execute("CREATE EXTENSION IF NOT EXISTS vector")
     register_vector(conn)
     return conn
 

@@ -33,6 +33,7 @@ services:
 
   api:
     image: rental-rag:local
+    pull_policy: never      # built by the ingest service
     environment: *env
     ports: ["8000:8000"]
     depends_on:
@@ -44,6 +45,7 @@ services:
 
   ui:
     image: rental-rag:local
+    pull_policy: never
     command: ["streamlit", "run", "ui/app.py", "--server.address=0.0.0.0", "--server.port=8501", "--server.headless=true"]
     environment:
       API_URL: http://api:8000
