@@ -1,0 +1,20 @@
+{"query": "looking for a 2-bhk flat around jayanagar, rs 25,000 max", "criteria": {"bhk": 2, "max_rent": 25000, "localities": ["jayanagar"]}}
+{"query": "any three bhk villas?", "criteria": {"bhk": 3, "property_type": "villa"}}
+{"query": "need a place near ecity for less than 12k", "criteria": {"max_rent": 12000, "near_hub": "electronic_city"}}
+{"query": "Kormangala 1bhk", "criteria": {"bhk": 1, "localities": ["koramangala"]}}
+{"query": "show me bargains in whitefield", "criteria": {"localities": ["whitefield"], "deals_only": true}}
+{"query": "2BHK, fully-furnished, Indira Nagar, up to 60k", "criteria": {"bhk": 2, "max_rent": 60000, "localities": ["indiranagar"], "furnishing": "full"}}
+{"query": "flats under 1.5 lakh in Koramangala", "criteria": {"max_rent": 150000, "localities": ["koramangala"]}}
+{"query": "rent ≤ 18000 in BTM", "criteria": {"max_rent": 18000, "localities": ["btm_layout"]}}
+{"query": "my office is on the ORR, 3 bedroom options?", "criteria": {"bhk": 3, "near_hub": "outer_ring_road"}}
+{"query": "semi furnished homes in Hebbal around 20-30k", "criteria": {"min_rent": 20000, "max_rent": 30000, "localities": ["hebbal"], "furnishing": "semi"}}
+{"query": "Cheap 1 BHK close to the Indiranagar metro", "criteria": {"bhk": 1, "localities": ["indiranagar"], "max_metro_km": 2.0}}
+{"query": "4 bhk in HSR", "criteria": {"bhk": 4, "localities": ["hsr_layout"]}}
+{"query": "2 bedroom near Manyata Tech Park, underpriced", "criteria": {"bhk": 2, "near_hub": "manyata", "deals_only": true}}
+{"query": "unfurnished apartments in Marathahalli under 22k", "criteria": {"max_rent": 22000, "localities": ["marathahalli"], "furnishing": "unfurnished", "property_type": "apartment"}}
+{"query": "1 bhk near JP Nagar metro station", "criteria": {"bhk": 1, "localities": ["jp_nagar"], "max_metro_km": 2.0}}
+{"query": "2bhk in Bellandur within budget of 35,000", "criteria": {"bhk": 2, "max_rent": 35000, "localities": ["bellandur"]}}
+{"query": "independent houses below market price", "criteria": {"property_type": "independent_house", "deals_only": true}}
+{"query": "Electronic city 3BHK", "criteria": {"bhk": 3, "localities": ["electronic_city"]}}
+{"query": "1BHK for a bachelor in Malleswaram", "criteria": {"bhk": 1, "localities": ["malleshwaram"]}}
+{"query": "Domlur or Ulsoor, two bhk, < 40k", "criteria": {"bhk": 2, "max_rent": 40000, "localities": ["domlur", "ulsoor"]}}

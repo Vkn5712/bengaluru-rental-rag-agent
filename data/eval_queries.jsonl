@@ -1,0 +1,30 @@
+{"query": "2BHK near a metro under ₹30k with deals", "criteria": {"bhk": 2, "max_rent": 30000, "max_metro_km": 2.0, "deals_only": true}}
+{"query": "furnished 1 bhk in HSR Layout below 25000", "criteria": {"bhk": 1, "max_rent": 25000, "localities": ["hsr_layout"], "furnishing": "full"}}
+{"query": "3 bedroom house near Manyata between 20k and 35k", "criteria": {"bhk": 3, "min_rent": 20000, "max_rent": 35000, "property_type": "independent_house", "near_hub": "manyata"}}
+{"query": "flat close to Whitefield, budget 40k", "criteria": {"max_rent": 40000, "near_hub": "whitefield"}}
+{"query": "semi furnished 2bhk in Electronic City", "criteria": {"bhk": 2, "localities": ["electronic_city"], "furnishing": "semi"}}
+{"query": "walking distance to metro, 1BHK, under 20k", "criteria": {"bhk": 1, "max_rent": 20000, "max_metro_km": 1.0}}
+{"query": "Koramangala 2 BHK apartment under 45000", "criteria": {"bhk": 2, "max_rent": 45000, "localities": ["koramangala"], "property_type": "apartment"}}
+{"query": "cheapest 3BHK deals in Bellandur", "criteria": {"bhk": 3, "localities": ["bellandur"], "deals_only": true}}
+{"query": "unfurnished two bedroom in Jayanagar", "criteria": {"bhk": 2, "localities": ["jayanagar"], "furnishing": "unfurnished"}}
+{"query": "Indiranagar flats under 50k near the metro", "criteria": {"max_rent": 50000, "localities": ["indiranagar"], "max_metro_km": 2.0}}
+{"query": "1 bhk in BTM or Silk Board below 18k", "criteria": {"bhk": 1, "max_rent": 18000, "localities": ["btm_layout", "silk_board"]}}
+{"query": "good deal near outer ring road", "criteria": {"near_hub": "outer_ring_road", "deals_only": true}}
+{"query": "fully furnished 3bhk in Whitefield", "criteria": {"bhk": 3, "localities": ["whitefield"], "furnishing": "full"}}
+{"query": "independent house in Malleshwaram under 35k", "criteria": {"max_rent": 35000, "localities": ["malleshwaram"], "property_type": "independent_house"}}
+{"query": "2 bhk below market rate in Marathahalli", "criteria": {"bhk": 2, "localities": ["marathahalli"], "deals_only": true}}
+{"query": "bachelor 1BHK near Electronic City under 15000", "criteria": {"bhk": 1, "max_rent": 15000, "near_hub": "electronic_city"}}
+{"query": "3 bhk apartment in Hebbal or Yelahanka", "criteria": {"bhk": 3, "localities": ["hebbal", "yelahanka"], "property_type": "apartment"}}
+{"query": "rent between 25k and 40k in JP Nagar, 2BHK", "criteria": {"bhk": 2, "min_rent": 25000, "max_rent": 40000, "localities": ["jp_nagar"]}}
+{"query": "semi-furnished flat near Domlur under 30 thousand", "criteria": {"max_rent": 30000, "localities": ["domlur"], "furnishing": "semi"}}
+{"query": "deals in Sarjapur", "criteria": {"localities": ["sarjapur"], "deals_only": true}}
+{"query": "2 BHK near metro in Rajajinagar", "criteria": {"bhk": 2, "localities": ["rajajinagar"], "max_metro_km": 2.0}}
+{"query": "1bhk in Kalyan Nagar max 20k", "criteria": {"bhk": 1, "max_rent": 20000, "localities": ["kalyan_nagar"]}}
+{"query": "family home 3 BHK in Basavanagudi", "criteria": {"bhk": 3, "localities": ["basavanagudi"]}}
+{"query": "work at Manyata, want a 2bhk under 25k", "criteria": {"bhk": 2, "max_rent": 25000, "near_hub": "manyata"}}
+{"query": "Frazer Town or Cooke Town 2BHK, budget 30k", "criteria": {"bhk": 2, "max_rent": 30000, "localities": ["frazer_town", "cooke_town"]}}
+{"query": "unfurnished house in Banashankari", "criteria": {"localities": ["banashankari"], "furnishing": "unfurnished", "property_type": "independent_house"}}
+{"query": "Ulsoor 1 BHK walking distance to metro", "criteria": {"bhk": 1, "localities": ["ulsoor"], "max_metro_km": 1.0}}
+{"query": "underpriced 2bhk anywhere under 20k", "criteria": {"bhk": 2, "max_rent": 20000, "deals_only": true}}
+{"query": "HSR 3bhk above 40k", "criteria": {"bhk": 3, "min_rent": 40000, "localities": ["hsr_layout"]}}
+{"query": "single bedroom flat in Yeshwanthpur", "criteria": {"bhk": 1, "localities": ["yeshwanthpur"]}}

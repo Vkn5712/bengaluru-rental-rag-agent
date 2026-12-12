@@ -1,0 +1,55 @@
+# docker compose up -d --build --wait     then http://localhost:8501 (UI) and http://localhost:8000/docs (API)
+# Add ANTHROPIC_API_KEY (or LLM_PROVIDER=google + GEMINI_API_KEY) to .env to turn on answers and the agent.
+name: rental-rag
+
+services:
+  db:
+    image: pgvector/pgvector:1.0.0-pg17
+    environment:
+      POSTGRES_USER: rental
+      POSTGRES_PASSWORD: rental-local-only
+      POSTGRES_DB: rental
+    ports: ["127.0.0.1:5434:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rental -d rental"]
+      interval: 2s
+      retries: 30
+
+  ingest:
+    build: .
+    image: rental-rag:local
+    command: ["python", "-m", "rental.cli", "ingest"]
+    environment: &env
+      DATABASE_URL: postgresql://rental:rental-local-only@db:5432/rental
+      LLM_PROVIDER: ${LLM_PROVIDER:-anthropic}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      LANGFUSE_PUBLIC_KEY: ${LANGFUSE_PUBLIC_KEY:-}
+      LANGFUSE_SECRET_KEY: ${LANGFUSE_SECRET_KEY:-}
+      LANGFUSE_BASE_URL: ${LANGFUSE_BASE_URL:-https://cloud.langfuse.com}
+    depends_on:
+      db: {condition: service_healthy}
+
+  api:
+    image: rental-rag:local
+    environment: *env
+    ports: ["8000:8000"]
+    depends_on:
+      ingest: {condition: service_completed_successfully}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 5s
+      retries: 20
+
+  ui:
+    image: rental-rag:local
+    command: ["streamlit", "run", "ui/app.py", "--server.address=0.0.0.0", "--server.port=8501", "--server.headless=true"]
+    environment:
+      API_URL: http://api:8000
+    ports: ["8501:8501"]
+    depends_on:
+      api: {condition: service_healthy}
+
+volumes:
+  pgdata:
